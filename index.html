@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Projects</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="pageHeader">
+        <h1>Mini Projects</h1>
+        <p class="subtitle">To-Do • Color Palette • Table Generator</p>
+      </header>
+
+      <section class="card">
+        <h2>Mini-Project 1: To-Do List</h2>
+
+        <section class="composer" aria-label="Add task">
+          <input id="taskInput" type="text" placeholder="Enter task..." autocomplete="off" />
+          <button id="addBtn" type="button">Add</button>
+        </section>
+
+        <section class="listWrap">
+          <div id="taskList" class="taskList" aria-live="polite"></div>
+        </section>
+      </section>
+
+      <section class="card">
+        <h2>Mini-Project 2: Color Palette Generator</h2>
+
+        <section class="paletteControls">
+          <button id="generatePaletteBtn" type="button">Generate</button>
+          <div class="smallMuted" id="paletteHint">Click a color to copy.</div>
+        </section>
+
+        <div id="palette" class="palette" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2>Mini-Project 3: Table Generator</h2>
+
+        <section class="tableControls">
+          <button id="generateTableBtn" type="button">Generate Table</button>
+          <div class="smallMuted">Dynamic rows &amp; cells from JavaScript data.</div>
+        </section>
+
+        <div id="tableWrap" class="tableWrap" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+
+
+
